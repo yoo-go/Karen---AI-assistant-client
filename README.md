@@ -141,7 +141,7 @@ Runs on `http://localhost:8000`.
 Create `.env` in the project root:
 
 ```env
-DEEPSEEK_API_KEY=sk-your-key-here
+API_KEY=sk-your-key-here
 ```
 
 DeepSeek endpoint: `https://api.deepseek.com`, model: `deepseek-chat`.
