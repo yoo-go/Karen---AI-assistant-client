@@ -1,4 +1,3 @@
-```markdown
 # Karen — Desktop AI Assistant (LLM API Client)
 
 A lightweight desktop AI assistant built with **Go + Wails**.  
@@ -220,4 +219,3 @@ Idle CPU usage: **~0%** (no continuous mic capture in hotkey mode).
 ## 📄 License
 
 MIT — see [LICENSE](LICENSE).
-```
